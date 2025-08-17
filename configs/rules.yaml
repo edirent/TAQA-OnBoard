@@ -1,0 +1,11 @@
+window_minutes: 10
+flow_rules:
+  critical_over_pct: 130
+  high_range_pct: [110, 130]
+vibration:
+  iso_limit_mms: 7.1
+temperature:
+  limit_c: 90
+sigma:
+  baseline_hours: 24
+  high_sigma: 3.0
